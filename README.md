@@ -3,6 +3,9 @@ README
 # 🔐 Multi-User Digital Door Lock (Verilog)
  
 A 4-user digital door lock written in Verilog HDL. Each user has a 4-bit user ID and their own 4-bit secret code. A correct code opens the door. Three wrong codes in a row lock that user out until the system is reset, while the other users can still get in.
+
+<img width="1908" height="1042" alt="Screenshot 2026-12-13 022725" src="https://github.com/user-attachments/assets/d6561e19-8c58-45a0-b78e-653c91cd38fd" />
+
  
 ---
  
@@ -150,13 +153,11 @@ stateDiagram-v2
  
 ## 🧪 Simulation
  
-### Run with Icarus Verilog
- 
 ```bash
-iverilog -o lock_sim tb_lock.v lock.v
-vvp lock_sim
-gtkwave tb_lock.vcd     # optional: view waveforms
+: view waveforms
 ```
+<img width="1885" height="377" alt="Screenshot 2026-12-13 022840" src="https://github.com/user-attachments/assets/c3c7ef96-289d-4096-900f-e2fcd65b88c5" />
+
  
 ### Test Cases
  
